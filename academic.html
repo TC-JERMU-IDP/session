@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thank you for visiting IDP IELTS Brisbane!</title>
+
+    <!-- Montserrat Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --primary-red: #E4002B;
+            --dark-navy: #002B49;
+            --light-grey: #F5F5F5;
+            --mid-grey: #4A4A4A;
+            --white: #FFFFFF;
+        }
+
+        body {
+            margin: 0;
+            font-family: 'Montserrat', Arial, sans-serif;
+            background: var(--light-grey);
+            color: var(--mid-grey);
+        }
+
+        header {
+            background: var(--dark-navy);
+            color: var(--white);
+            padding: 30px;
+            text-align: center;
+        }
+
+        h1, h2 {
+            margin: 0 0 20px;
+            color: var(--dark-navy);
+        }
+
+        .hero {
+            background: var(--white);
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        .card {
+            background: var(--white);
+            padding: 20px;
+            margin: 20px auto;
+            max-width: 900px;
+            border-radius: 6px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+        }
+
+        /* Primary grid */
+        .link-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+            margin-top: 25px;
+        }
+
+        .btn-tile {
+            background: var(--primary-red);
+            color: var(--white);
+            padding: 30px 20px;
+            text-decoration: none;
+            font-weight: 600;
+            border-radius: 6px;
+            text-align: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: background 0.2s ease, transform 0.15s ease;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+        }
+
+        .btn-tile:hover {
+            background: #c30025;
+            transform: translateY(-3px);
+        }
+
+        /* Secondary grid */
+        .secondary-card {
+            background: #fafafa;
+        }
+
+        .secondary-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .btn-secondary {
+            background: #d9d9d9;
+            color: var(--dark-navy);
+            padding: 12px 16px;
+            text-decoration: none;
+            font-weight: 500;
+            border-radius: 4px;
+            text-align: center;
+            transition: background 0.2s ease, transform 0.15s ease;
+            box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+        }
+
+        .btn-secondary:hover {
+            background: #c7c7c7;
+            transform: translateY(-2px);
+        }
+
+        /* Thank‑you section */
+        .thankyou-card {
+            text-align: center;
+        }
+
+        .thankyou-text {
+            font-size: 1.1rem;
+            margin-bottom: 25px;
+            color: var(--dark-navy);
+            font-weight: 500;
+        }
+
+        .review-qr img {
+            max-width: 300px;
+            height: auto;
+        }
+
+        footer {
+            background: var(--dark-navy);
+            color: var(--white);
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+
+	.fade-overlay {
+	  position: fixed;
+	  top: 0;
+	  left: 0;
+	  width: 100%;
+	  height: 100%;
+	  background: #d50000;
+	  z-index: 9999;
+	  animation: fadeOut 2s ease forwards;
+	}
+
+	@keyframes fadeOut {
+	  from {
+	    opacity: 1;
+	  }
+	  to {
+	    opacity: 0;
+	    visibility: hidden;
+	  }
+	}
+    </style>
+</head>
+
+<body>
+
+<div class="fade-overlay"></div>
+
+<a class="btn-tile" 
+           href="https://ielts.com.au/"  target="_blank"
+           target="_blank" rel="noopener noreferrer">
+           <img src="white idp no background.png" alt="IDP IELTS" width=180 height=100>
+        </a>
+
+<section class="hero">
+    <h2>Your Journey Starts Here</h2>
+    <p>Please feel free to familiarise yourself with the IELTS on Computer test:</p>
+</section>
+
+<section class="card">
+    <h2><center>Practice Test Links</center></h2>
+
+    <div class="link-grid">
+        <a class="btn-tile" 
+           href="https://demo-ielts.inspera.com/player/?assessmentRunId=131012334&context=exam#/section/128121996/question/128121965/scorableItem/1" 
+           target="_blank" rel="noopener noreferrer">
+           Listening
+        </a>
+
+        <a class="btn-tile" 
+           href="https://demo-ielts.inspera.com/player/?assessmentRunId=131013388&context=exam#/section/128121930/question/128121896/scorableItem/1" 
+           target="_blank" rel="noopener noreferrer">
+           Reading
+        </a>
+
+        <a class="btn-tile" 
+           href="https://demo-ielts.inspera.com/player/?assessmentRunId=131013741&context=exam#/section/128125100/question/128121843/scorableItem/1" 
+           target="_blank" rel="noopener noreferrer">
+           Writing
+        </a>
+    </div>
+</section>
+
+<section class="card thankyou-card">
+    <p class="thankyou-text">
+        Thank you for visiting us at IDP IELTS Brisbane. Please consider leaving us a review.
+    </p>
+
+    <div class="review-qr">
+        <a href="https://g.page/r/CTr-Me5C9Zr_EBM/review" target="_blank"> <img src="data:image/png;base64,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" alt="QR Code to Review" width="400" height="400"> </a>
+
+<p class="thankyou-text">
+        We value your feedback.
+    </p>
+
+</section>
+
+<!-- Secondary 2‑button grid -->
+<section class="card secondary-card">
+
+    <h2><center>More Preparation Resources</center></h2>
+
+    <div class="secondary-grid">
+
+        <a class="btn-secondary" 
+           href="https://ielts.com.au/australia/prepare/ielts-mock-test-by-e2language"
+           target="_blank" rel="noopener noreferrer">
+           IELTS Mock Test by E2Language
+        </a>
+
+        <a class="btn-secondary" 
+           href="https://ielts.com.au/australia/prepare/events"
+           target="_blank" rel="noopener noreferrer">
+           IELTS Masterclass
+        </a>
+    </div>
+</section>

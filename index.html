@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Welcome</title>
+
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      background: #d50000;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: "Aptos", Arial, sans-serif;
+      font-weight: bold;
+      color: white;
+      text-align: center;
+    }
+
+    .container {
+      transform: translateY(-40px);
+      opacity: 0;
+      animation: fadeIn 4.5s ease forwards;
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(-50px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(-40px);
+      }
+    }
+
+    .logo img {
+      max-width: 220px;
+      display: block;
+      margin: 0 auto;
+      cursor: pointer;
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .logo img:hover {
+      transform: scale(1.05) translateY(-3px);
+    }
+
+    .text {
+      margin-top: 40px;
+      font-size: 1.0rem;
+    }
+
+    .buttons {
+      margin-top: 20px;
+    }
+
+    .buttons button {
+      padding: 10px 20px;
+      margin: 10px;
+      font-size: 28px;
+      border-radius: 5px;
+      cursor: pointer;
+      font-family: "Aptos", Arial, sans-serif;
+      font-weight: bold;
+      transition: all 0.25s ease;
+    }
+
+    .academic {
+      background: transparent;
+      color: white;
+      border: 2px solid white;
+    }
+
+    .academic:hover {
+      transform: translateY(-3px);
+      background: white;
+      color: #d50000;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+    }
+
+    .general {
+      background: transparent;
+      border: 2px solid white;
+      color: white;
+    }
+
+    .general:hover {
+      transform: translateY(-3px);
+      background: white;
+      color: #d50000;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+    }
+
+    .footer-hidden {
+      position: absolute;
+      bottom: 10px;
+      right: 15px;
+      color: #d50000;
+      font-size: 6px;
+    }
+
+	.buttons a {
+	color: white;
+	text-decoration: none;
+	}
+
+	.buttons a:visited {
+	color: white;
+	}
+
+	.buttons a:hover {
+	color: #d50000;
+	}
+
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+
+    <div class="logo">
+      <a href="https://ielts.com.au/" target="_blank"> <img src="white idp no background.png">
+	</a>
+    </div>
+
+    <div class="text">
+      I wish to familiarise myself with...
+    </div>
+
+    <div class="buttons">
+      <button class="academic"><a href="academic.html">Academic IELTS</a></button>
+      <button class="general"><a href="general.html">General Training IELTS</a></button>
+    </div>
+
+  </div>
+
+  <div class="footer-hidden">
+    56 69 62 65 63 6F 64 65 64 20 61 6E 64 20 66 69 78 65 64 20 62 79 20 4A 65 72 6D 75 20 48 61 75 74 73 61 6C 6F 2C 20 54 65 73 74 20 43 65 6E 74 72 65 20 43 6F 6F 72 64 69 6E 61 74 6F 72 20 61 74 20 49 44 50 20 49 45 4C 54 53 20 42 72 69 73 62 61 6E 65 2C 20 4A 75 6E 65 20 32 30 32 36 2C 20 75 73 69 6E 67 20 43 6F 50 69 6C 6F 74
+  </div>
+
+</body>
+</html>
